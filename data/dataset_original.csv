@@ -1,0 +1,129 @@
+model_name,provider,parameter_size_B,is_open_source,context_window,release_date,benchmark_name,score,primary_category,avg_latency_ms,cost_per_1k_tokens,license
+GPT-4o,OpenAI,200.0,false,8192,2023-12,MMLU,68.39,Math,2235.0,0.0328,Proprietary
+GPT-4o,OpenAI,200.0,false,8192,2023-12,HumanEval,75.6,Math,143.8,0.0057,Proprietary
+GPT-4o,OpenAI,200.0,false,8192,2023-12,GSM8K,61.51,Math,2162.3,0.0421,Proprietary
+GPT-4o,OpenAI,200.0,false,8192,2023-12,HellaSwag,66.55,Math,1375.2,0.0168,Proprietary
+GPT-4o,OpenAI,200.0,false,8192,2023-12,ARC-Challenge,79.55,Math,1296.7,0.0167,Proprietary
+GPT-4o,OpenAI,200.0,false,8192,2023-12,TruthfulQA,63.36,Math,2302.3,0.0062,Proprietary
+GPT-4o,OpenAI,200.0,false,8192,2023-12,MATH,59.04,Math,178.2,0.0276,Proprietary
+GPT-4o,OpenAI,200.0,false,8192,2023-12,BBH,68.05,Math,2770.8,0.0048,Proprietary
+GPT-4o-mini,OpenAI,30.0,false,65536,2024-10,MMLU,54.04,Coding,903.7,0.0049,Proprietary
+GPT-4o-mini,OpenAI,30.0,false,65536,2024-10,HumanEval,42.18,Coding,348.0,0.0168,Proprietary
+GPT-4o-mini,OpenAI,30.0,false,65536,2024-10,GSM8K,46.04,Coding,668.0,0.0161,Proprietary
+GPT-4o-mini,OpenAI,30.0,false,65536,2024-10,HellaSwag,58.84,Coding,1961.7,0.0366,Proprietary
+GPT-4o-mini,OpenAI,30.0,false,65536,2024-10,ARC-Challenge,39.53,Coding,1169.4,0.0594,Proprietary
+GPT-4o-mini,OpenAI,30.0,false,65536,2024-10,TruthfulQA,46.34,Coding,1693.0,0.0411,Proprietary
+GPT-4o-mini,OpenAI,30.0,false,65536,2024-10,MATH,48.62,Coding,980.6,0.0161,Proprietary
+GPT-4o-mini,OpenAI,30.0,false,65536,2024-10,BBH,37.16,Coding,2831.6,0.0526,Proprietary
+GPT-3.5-Turbo,OpenAI,20.0,false,128000,2023-11,MMLU,47.67,Reasoning,831.4,0.0149,Proprietary
+GPT-3.5-Turbo,OpenAI,20.0,false,128000,2023-11,HumanEval,43.39,Reasoning,825.1,0.0351,Proprietary
+GPT-3.5-Turbo,OpenAI,20.0,false,128000,2023-11,GSM8K,50.12,Reasoning,2992.7,0.0306,Proprietary
+GPT-3.5-Turbo,OpenAI,20.0,false,128000,2023-11,HellaSwag,38.9,Reasoning,189.0,0.0067,Proprietary
+GPT-3.5-Turbo,OpenAI,20.0,false,128000,2023-11,ARC-Challenge,48.92,Reasoning,237.4,0.023,Proprietary
+GPT-3.5-Turbo,OpenAI,20.0,false,128000,2023-11,TruthfulQA,49.87,Reasoning,1610.9,0.0583,Proprietary
+GPT-3.5-Turbo,OpenAI,20.0,false,128000,2023-11,MATH,48.36,Reasoning,1634.1,0.0161,Proprietary
+GPT-3.5-Turbo,OpenAI,20.0,false,128000,2023-11,BBH,48.39,Reasoning,379.1,0.0261,Proprietary
+Claude-3.5-Sonnet,Anthropic,175.0,false,1000000,2023-12,MMLU,60.38,Instruction-Following,2742.3,0.0522,Proprietary
+Claude-3.5-Sonnet,Anthropic,175.0,false,1000000,2023-12,HumanEval,64.21,Instruction-Following,1934.9,0.0366,Proprietary
+Claude-3.5-Sonnet,Anthropic,175.0,false,1000000,2023-12,GSM8K,61.8,Instruction-Following,2346.9,0.0319,Proprietary
+Claude-3.5-Sonnet,Anthropic,175.0,false,1000000,2023-12,HellaSwag,52.05,Instruction-Following,1006.3,0.0013,Proprietary
+Claude-3.5-Sonnet,Anthropic,175.0,false,1000000,2023-12,ARC-Challenge,83.66,Instruction-Following,957.2,0.0036,Proprietary
+Claude-3.5-Sonnet,Anthropic,175.0,false,1000000,2023-12,TruthfulQA,69.29,Instruction-Following,2843.5,0.0052,Proprietary
+Claude-3.5-Sonnet,Anthropic,175.0,false,1000000,2023-12,MATH,62.98,Instruction-Following,428.8,0.0286,Proprietary
+Claude-3.5-Sonnet,Anthropic,175.0,false,1000000,2023-12,BBH,72.81,Instruction-Following,831.9,0.0524,Proprietary
+Claude-3-Opus,Anthropic,300.0,false,200000,2023-09,MMLU,79.63,Instruction-Following,2031.5,0.0225,Proprietary
+Claude-3-Opus,Anthropic,300.0,false,200000,2023-09,HumanEval,80.08,Instruction-Following,1381.9,0.0149,Proprietary
+Claude-3-Opus,Anthropic,300.0,false,200000,2023-09,GSM8K,74.58,Instruction-Following,1785.9,0.0005,Proprietary
+Claude-3-Opus,Anthropic,300.0,false,200000,2023-09,HellaSwag,81.99,Instruction-Following,223.7,0.0041,Proprietary
+Claude-3-Opus,Anthropic,300.0,false,200000,2023-09,ARC-Challenge,64.72,Instruction-Following,871.5,0.0292,Proprietary
+Claude-3-Opus,Anthropic,300.0,false,200000,2023-09,TruthfulQA,83.04,Instruction-Following,2183.9,0.053,Proprietary
+Claude-3-Opus,Anthropic,300.0,false,200000,2023-09,MATH,69.7,Instruction-Following,328.3,0.0396,Proprietary
+Claude-3-Opus,Anthropic,300.0,false,200000,2023-09,BBH,79.74,Instruction-Following,1262.8,0.0518,Proprietary
+Claude-3-Haiku,Anthropic,20.0,false,4096,2023-01,MMLU,50.32,Reasoning,615.2,0.0322,Proprietary
+Claude-3-Haiku,Anthropic,20.0,false,4096,2023-01,HumanEval,35.52,Reasoning,591.3,0.0278,Proprietary
+Claude-3-Haiku,Anthropic,20.0,false,4096,2023-01,GSM8K,60.57,Reasoning,2575.1,0.006,Proprietary
+Claude-3-Haiku,Anthropic,20.0,false,4096,2023-01,HellaSwag,52.19,Reasoning,1644.7,0.001,Proprietary
+Claude-3-Haiku,Anthropic,20.0,false,4096,2023-01,ARC-Challenge,36.95,Reasoning,1248.9,0.0289,Proprietary
+Claude-3-Haiku,Anthropic,20.0,false,4096,2023-01,TruthfulQA,48.62,Reasoning,2712.2,0.01,Proprietary
+Claude-3-Haiku,Anthropic,20.0,false,4096,2023-01,MATH,13.37,Reasoning,891.5,0.0418,Proprietary
+Claude-3-Haiku,Anthropic,20.0,false,4096,2023-01,BBH,56.87,Reasoning,2360.9,0.0397,Proprietary
+Gemini-1.5-Pro,Google,250.0,false,1000000,2023-04,MMLU,78.97,Math,229.8,0.0189,Proprietary
+Gemini-1.5-Pro,Google,250.0,false,1000000,2023-04,HumanEval,70.93,Math,1456.5,0.0552,Proprietary
+Gemini-1.5-Pro,Google,250.0,false,1000000,2023-04,GSM8K,83.2,Math,2561.5,0.0042,Proprietary
+Gemini-1.5-Pro,Google,250.0,false,1000000,2023-04,HellaSwag,70.44,Math,2592.4,0.0243,Proprietary
+Gemini-1.5-Pro,Google,250.0,false,1000000,2023-04,ARC-Challenge,79.88,Math,167.2,0.005,Proprietary
+Gemini-1.5-Pro,Google,250.0,false,1000000,2023-04,TruthfulQA,77.36,Math,1717.4,0.0191,Proprietary
+Gemini-1.5-Pro,Google,250.0,false,1000000,2023-04,MATH,62.46,Math,436.1,0.0388,Proprietary
+Gemini-1.5-Pro,Google,250.0,false,1000000,2023-04,BBH,72.34,Math,2790.6,0.0562,Proprietary
+Gemini-1.5-Flash,Google,50.0,false,4096,2024-10,MMLU,62.52,Multilingual,832.3,0.056,Proprietary
+Gemini-1.5-Flash,Google,50.0,false,4096,2024-10,HumanEval,58.66,Multilingual,2643.8,0.0222,Proprietary
+Gemini-1.5-Flash,Google,50.0,false,4096,2024-10,GSM8K,46.57,Multilingual,1854.4,0.0592,Proprietary
+Gemini-1.5-Flash,Google,50.0,false,4096,2024-10,HellaSwag,45.84,Multilingual,73.1,0.049,Proprietary
+Gemini-1.5-Flash,Google,50.0,false,4096,2024-10,ARC-Challenge,39.37,Multilingual,446.2,0.007,Proprietary
+Gemini-1.5-Flash,Google,50.0,false,4096,2024-10,TruthfulQA,31.53,Multilingual,1682.0,0.0164,Proprietary
+Gemini-1.5-Flash,Google,50.0,false,4096,2024-10,MATH,39.57,Multilingual,828.8,0.0294,Proprietary
+Gemini-1.5-Flash,Google,50.0,false,4096,2024-10,BBH,54.3,Multilingual,2546.0,0.0056,Proprietary
+Gemini-1.0-Pro,Google,100.0,false,200000,2024-01,MMLU,63.18,General,526.7,0.0266,Proprietary
+Gemini-1.0-Pro,Google,100.0,false,200000,2024-01,HumanEval,71.34,General,1704.7,0.0068,Proprietary
+Gemini-1.0-Pro,Google,100.0,false,200000,2024-01,GSM8K,64.87,General,156.3,0.0222,Proprietary
+Gemini-1.0-Pro,Google,100.0,false,200000,2024-01,HellaSwag,55.4,General,1317.9,0.0026,Proprietary
+Gemini-1.0-Pro,Google,100.0,false,200000,2024-01,ARC-Challenge,66.51,General,167.7,0.0215,Proprietary
+Gemini-1.0-Pro,Google,100.0,false,200000,2024-01,TruthfulQA,55.18,General,2017.5,0.0213,Proprietary
+Gemini-1.0-Pro,Google,100.0,false,200000,2024-01,MATH,55.23,General,2781.0,0.0143,Proprietary
+Gemini-1.0-Pro,Google,100.0,false,200000,2024-01,BBH,40.69,General,2409.7,0.0107,Proprietary
+Command-R-Plus,Cohere,7.0,false,4096,2024-08,MMLU,44.4,General,920.6,0.0449,Proprietary
+Command-R-Plus,Cohere,7.0,false,4096,2024-08,HumanEval,34.4,General,439.9,0.0324,Proprietary
+Command-R-Plus,Cohere,7.0,false,4096,2024-08,GSM8K,41.62,General,2499.9,0.0155,Proprietary
+Command-R-Plus,Cohere,7.0,false,4096,2024-08,HellaSwag,47.41,General,1471.5,0.0484,Proprietary
+Command-R-Plus,Cohere,7.0,false,4096,2024-08,ARC-Challenge,46.67,General,2890.5,0.0085,Proprietary
+Command-R-Plus,Cohere,7.0,false,4096,2024-08,TruthfulQA,54.48,General,2587.4,0.0435,Proprietary
+Command-R-Plus,Cohere,7.0,false,4096,2024-08,MATH,52.83,General,2382.5,0.0009,Proprietary
+Command-R-Plus,Cohere,7.0,false,4096,2024-08,BBH,41.94,General,1391.6,0.0404,Proprietary
+Command-R,Cohere,30.0,false,200000,2024-02,MMLU,51.43,Instruction-Following,1706.2,0.0549,Proprietary
+Command-R,Cohere,30.0,false,200000,2024-02,HumanEval,42.55,Instruction-Following,236.5,0.0494,Proprietary
+Command-R,Cohere,30.0,false,200000,2024-02,GSM8K,53.04,Instruction-Following,462.3,0.0568,Proprietary
+Command-R,Cohere,30.0,false,200000,2024-02,HellaSwag,47.44,Instruction-Following,1503.2,0.0059,Proprietary
+Command-R,Cohere,30.0,false,200000,2024-02,ARC-Challenge,57.86,Instruction-Following,2027.9,0.0446,Proprietary
+Command-R,Cohere,30.0,false,200000,2024-02,TruthfulQA,59.56,Instruction-Following,1286.4,0.0446,Proprietary
+Command-R,Cohere,30.0,false,200000,2024-02,MATH,27.74,Instruction-Following,1253.9,0.0571,Proprietary
+Command-R,Cohere,30.0,false,200000,2024-02,BBH,38.32,Instruction-Following,1143.1,0.0267,Proprietary
+Jamba-1.5-Large,AI21 Labs,120.0,false,65536,2024-07,MMLU,54.08,Multilingual,342.6,0.0421,Proprietary
+Jamba-1.5-Large,AI21 Labs,120.0,false,65536,2024-07,HumanEval,69.01,Multilingual,1970.2,0.0462,Proprietary
+Jamba-1.5-Large,AI21 Labs,120.0,false,65536,2024-07,GSM8K,65.61,Multilingual,724.1,0.0204,Proprietary
+Jamba-1.5-Large,AI21 Labs,120.0,false,65536,2024-07,HellaSwag,64.42,Multilingual,1277.2,0.0058,Proprietary
+Jamba-1.5-Large,AI21 Labs,120.0,false,65536,2024-07,ARC-Challenge,56.07,Multilingual,500.3,0.0554,Proprietary
+Jamba-1.5-Large,AI21 Labs,120.0,false,65536,2024-07,TruthfulQA,47.17,Multilingual,2503.7,0.0057,Proprietary
+Jamba-1.5-Large,AI21 Labs,120.0,false,65536,2024-07,MATH,40.73,Multilingual,1780.1,0.0337,Proprietary
+Jamba-1.5-Large,AI21 Labs,120.0,false,65536,2024-07,BBH,47.48,Multilingual,410.6,0.0213,Proprietary
+Jamba-1.5-Mini,AI21 Labs,3.8,false,200000,2023-05,MMLU,43.55,Multilingual,506.5,0.029,Proprietary
+Jamba-1.5-Mini,AI21 Labs,3.8,false,200000,2023-05,HumanEval,53.12,Multilingual,1082.8,0.0334,Proprietary
+Jamba-1.5-Mini,AI21 Labs,3.8,false,200000,2023-05,GSM8K,34.23,Multilingual,1315.9,0.0337,Proprietary
+Jamba-1.5-Mini,AI21 Labs,3.8,false,200000,2023-05,HellaSwag,51.44,Multilingual,1884.1,0.0405,Proprietary
+Jamba-1.5-Mini,AI21 Labs,3.8,false,200000,2023-05,ARC-Challenge,38.03,Multilingual,2095.7,0.0018,Proprietary
+Jamba-1.5-Mini,AI21 Labs,3.8,false,200000,2023-05,TruthfulQA,33.4,Multilingual,2299.1,0.0553,Proprietary
+Jamba-1.5-Mini,AI21 Labs,3.8,false,200000,2023-05,MATH,29.18,Multilingual,255.3,0.0445,Proprietary
+Jamba-1.5-Mini,AI21 Labs,3.8,false,200000,2023-05,BBH,54.53,Multilingual,320.7,0.0319,Proprietary
+Gemma-2-27B,Google,27.0,false,200000,2024-08,MMLU,37.53,Math,2827.2,0.0358,Proprietary
+Gemma-2-27B,Google,27.0,false,200000,2024-08,HumanEval,57.82,Math,509.0,0.0453,Proprietary
+Gemma-2-27B,Google,27.0,false,200000,2024-08,GSM8K,41.76,Math,1300.8,0.0365,Proprietary
+Gemma-2-27B,Google,27.0,false,200000,2024-08,HellaSwag,46.99,Math,685.9,0.0308,Proprietary
+Gemma-2-27B,Google,27.0,false,200000,2024-08,ARC-Challenge,48.73,Math,1799.7,0.0317,Proprietary
+Gemma-2-27B,Google,27.0,false,200000,2024-08,TruthfulQA,47.05,Math,700.5,0.0591,Proprietary
+Gemma-2-27B,Google,27.0,false,200000,2024-08,MATH,27.88,Math,2304.3,0.0174,Proprietary
+Gemma-2-27B,Google,27.0,false,200000,2024-08,BBH,50.01,Math,1517.3,0.0259,Proprietary
+Gemma-2-9B,Google,9.0,false,16384,2024-09,MMLU,31.03,Instruction-Following,1094.8,0.0239,Proprietary
+Gemma-2-9B,Google,9.0,false,16384,2024-09,HumanEval,45.51,Instruction-Following,1336.8,0.0276,Proprietary
+Gemma-2-9B,Google,9.0,false,16384,2024-09,GSM8K,32.86,Instruction-Following,1243.0,0.0384,Proprietary
+Gemma-2-9B,Google,9.0,false,16384,2024-09,HellaSwag,44.03,Instruction-Following,1244.8,0.058,Proprietary
+Gemma-2-9B,Google,9.0,false,16384,2024-09,ARC-Challenge,42.04,Instruction-Following,2084.3,0.0218,Proprietary
+Gemma-2-9B,Google,9.0,false,16384,2024-09,TruthfulQA,40.29,Instruction-Following,362.3,0.0262,Proprietary
+Gemma-2-9B,Google,9.0,false,16384,2024-09,MATH,37.8,Instruction-Following,703.6,0.0468,Proprietary
+Gemma-2-9B,Google,9.0,false,16384,2024-09,BBH,39.67,Instruction-Following,1918.0,0.0319,Proprietary
+Grok-2,xAI,300.0,false,16384,2024-03,MMLU,68.16,Coding,2712.8,0.0433,Proprietary
+Grok-2,xAI,300.0,false,16384,2024-03,HumanEval,61.32,Coding,1124.7,0.0432,Proprietary
+Grok-2,xAI,300.0,false,16384,2024-03,GSM8K,79.97,Coding,2362.2,0.0141,Proprietary
+Grok-2,xAI,300.0,false,16384,2024-03,HellaSwag,66.43,Coding,2898.5,0.0471,Proprietary
+Grok-2,xAI,300.0,false,16384,2024-03,ARC-Challenge,87.67,Coding,1732.7,0.0265,Proprietary
+Grok-2,xAI,300.0,false,16384,2024-03,TruthfulQA,89.46,Coding,2345.5,0.0302,Proprietary
+Grok-2,xAI,300.0,false,16384,2024-03,MATH,66.07,Coding,2625.4,0.0032,Proprietary
+Grok-2,xAI,300.0,false,16384,2024-03,BBH,79.45,Coding,1145.1,0.0561,Proprietary
